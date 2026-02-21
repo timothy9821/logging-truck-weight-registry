@@ -1,0 +1,1 @@
+# logging-truck-weight-registry
